@@ -100,13 +100,11 @@ An open-source NestJS caching library with decorator-based APIs, centralized mul
 ## Recent Writing
 
 <!-- BLOG-POST-LIST:START -->
-
-* [How a Simple Screen Share Feature Turned Into a WebRTC Rabbit Hole](https://dev.to/mouloud_hasrane_c99b0f49a/how-a-simple-screen-share-feature-turned-into-a-webrtc-rabbit-hole-123j)
-* [A Deep Dive Into How Backend Servers Handle HTTP Connections](https://dev.to/mouloud_hasrane_c99b0f49a/a-deep-dive-on-how-backend-servers-handles-http-connections-1jom)
-* [WebSocket Authentication in NestJS: Handling JWT and Guards](https://dev.to/mouloud_hasrane_c99b0f49a/websocket-authentication-in-nestjs-handling-jwt-and-guards-4j27)
-* [Mastering Microservices with NestJS](https://dev.to/mouloud_hasrane_c99b0f49a/building-scalable-microservices-with-nestjs-5d16)
-* [Understanding Replication and Sharding in System Design](https://dev.to/mouloud_hasrane_c99b0f49a/understanding-replication-and-sharding-in-system-design-50o)
-
+- [How a Simple Screen Share Feature Turned Into a WebRTC Rabbit Hole](https://dev.to/mouloud_hasrane_c99b0f49a/how-a-simple-screen-share-feature-turned-into-a-webrtc-rabbit-hole-123j)
+- [A deep dive on how backend servers handles HTTP connections](https://dev.to/mouloud_hasrane_c99b0f49a/a-deep-dive-on-how-backend-servers-handles-http-connections-1jom)
+- [WebSocket Authentication in NestJS: Handling JWT and Guards](https://dev.to/mouloud_hasrane_c99b0f49a/websocket-authentication-in-nestjs-handling-jwt-and-guards-4j27)
+- [Mastering Microservices with NestJS: A Practical Guide to Scalable Architectures](https://dev.to/mouloud_hasrane_c99b0f49a/building-scalable-microservices-with-nestjs-5d16)
+- [Understanding Replication and Sharding in System Design](https://dev.to/mouloud_hasrane_c99b0f49a/understanding-replication-and-sharding-in-system-design-50o)
 <!-- BLOG-POST-LIST:END -->
 
 ---
