@@ -1,125 +1,134 @@
 <div align="center">
-  <div align="center">
-<img src="https://komarev.com/ghpvc/?username=mouloud240&&style=flat-square" align="center" />
-</div>  
-  
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" align="center" style="width: 100%" />
-</div>  
-  
-
-### <div align="center">I'm Mouloud, a software engineer with a focus on  Backend & sytems enginnering , and a distributed systems     </div>  
-[![wakatime](https://wakatime.com/badge/user/2265fdab-b958-49d1-8175-d67f90ff4a63.svg)](https://wakatime.com/@2265fdab-b958-49d1-8175-d67f90ff4a63)
-
-###  Philosophy
-
-> *“Let the masses chase applause and ship forgettable junk.*  
-> *Let them worship ‘fast’ and celebrate the **barely functional.***  
-> *I build what **time** can’t ignore — not for claps, not for cash, but because mediocrity makes me sick.”*
-
-  
-
--  I’m currently working on [Thor](https://github.com/mouloud240/Thor)
-
-- I’m currently learning  Advanced nestjs  & Golang
-  
-
--  Ask me about anything related Backend Developement ,Nest js,Golang,
-Databases,and Systems design   
-  
-
--  Fun fact: The first bug was an actual bug   
-  
-
-<br/>  
 
 
-## My Skill Set  
-<div align='center'>
-<table><tr>
+# Mouloud Hasrane
 
-<td valign="center" width="33%">
+### Backend Engineer · Distributed Systems · Node.js · NestJS · Go
 
+Building reliable backend systems, real-time applications, and scalable distributed infrastructure.
 
+<a href="https://github.com/mouloud240">
+  <img src="https://komarev.com/ghpvc/?username=mouloud240&label=Profile%20Views&color=red&style=flat" alt="Profile views" />
+</a>
 
-### Backend  
-<div align="center">  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://nestjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nestjs.svg" alt="NestJS" height="50" /></a>  
-<a href="https://www.go.dev.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Golang" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-<a href="https://kafka.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_kafka-icon.svg" alt="Kafka" height="50" /></a>  
-<a href="https://www.jestjs.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jest.svg" alt="Jest" height="50" /></a>  
-<a href="https://www.prisma.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/prisma.png" alt="Prisma" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /></a>  
-<a href="https://www.rabbitmq.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" alt="RabbitMQ" height="50" /></a>  
-<a href="https://www.mqtt.org/" target="_blank"><img style="margin: 10px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjj2neUdPB6Tpgdh1snPJQNPAgxLtQdP_IHO-fKkb0Mw&s&ec=72940543" alt="mqtt" height="50" /></a>  
+[![WakaTime](https://wakatime.com/badge/user/2265fdab-b958-49d1-8175-d67f90ff4a63.svg)](https://wakatime.com/@2265fdab-b958-49d1-8175-d67f90ff4a63)
+
+<img
+  src="https://media1.tenor.com/m/V525Tb6lPUcAAAAC/subaru-natsuki-subaru-re-zero.gif"
+  alt="Subaru Natsuki"
+  width="500"
+/>
 </div>
 
-</td><td valign="top" width="33%">
 
 
+---
 
-### DevOps  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-</div>
+## About Me
 
-</td></tr></table> </div>
+Backend engineer with experience designing and shipping production systems using **TypeScript, Node.js, NestJS, PostgreSQL, Redis, Kafka, and Docker**.
 
-<br/>  
+My work focuses on:
 
+* Designing scalable **REST and GraphQL APIs**
+* Building **event-driven and distributed systems**
+* Developing **real-time applications** with WebSockets
+* Designing secure authentication systems using **OAuth2, SAML, SCIM, and JWT**
+* Improving system reliability through testing, observability, caching, and resilient infrastructure
 
-## Connect with me  
+Currently exploring **advanced NestJS patterns, Go, storage engines, and distributed systems**.
+
+> The best skill an engineer can have is the ability to build simple systems. In an age of increasing complexity—especially with AI agents—the discipline to keep things simple matters more than ever.
+---
+
+## Featured Work
+
+###  [Thor](https://github.com/mouloud240/Thor)
+
+A backend-focused project exploring scalable architecture, distributed systems concepts, and production-grade engineering practices.
+
+### [AI Orchestration System](https://github.com/mouloud240/bob-the-builder)
+
+A multi-agent orchestration platform built with **TypeScript and Go**. It coordinates AI coding agents, isolates work using Git worktrees, and maintains auditable, recoverable execution state.
+
+###  [MediaSoup Express](https://github.com/mouloud240/media-Soup-Express)
+
+A Dockerized **MediaSoup SFU microservice** providing REST APIs for managing WebRTC workers, transports, and producers.
+
+###  [NestJS Redis Caching Module](https://github.com/mouloud240/Nestjs-redis)
+
+An open-source NestJS caching library with decorator-based APIs, centralized multi-instance caching, and adaptive TTL tuning.
+
+---
+
+## Engineering Stack
+
 <div align="center">
 
-<a href="https://www.facebook.com/mouloud.dz.98" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/flugelx" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/mouloud-hasrane-85bb47291" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://dev.to/mouloud_hasrane_c99b0f49a" target="_blank">
-<img src=https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white alt=devto style="margin-bottom: 5px;" />
-</a>
-<a href="https://medium.com/@mouloudhasrane24" target="_blank">
-<img src=https://img.shields.io/badge/medium-%23292929.svg?&style=for-the-badge&logo=medium&logoColor=white alt=medium style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
+### Backend
 
-<br/>  
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,go,graphql" />
 
+### Databases & Search
 
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch" />
 
-## Recent Blog Posts  
+### Messaging & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=kafka,rabbitmq,docker,nginx,linux" />
+
+### Tooling
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,aws,gcp" />
+
+</div>
+
+---
+
+## Current Focus
+
+```text
+→ Advanced NestJS architecture
+→ Go and systems programming
+→ Storage engines and database internals
+→ Distributed systems and event-driven architecture
+→ Backend performance and reliability
+```
+
+---
+
+## Recent Writing
+
 <!-- BLOG-POST-LIST:START -->
-- [How a Simple Screen Share Feature Turned Into a WebRTC Rabbit Hole](https://dev.to/mouloud_hasrane_c99b0f49a/how-a-simple-screen-share-feature-turned-into-a-webrtc-rabbit-hole-123j)
-- [A deep dive on how backend servers handles HTTP connections](https://dev.to/mouloud_hasrane_c99b0f49a/a-deep-dive-on-how-backend-servers-handles-http-connections-1jom)
-- [WebSocket Authentication in NestJS: Handling JWT and Guards](https://dev.to/mouloud_hasrane_c99b0f49a/websocket-authentication-in-nestjs-handling-jwt-and-guards-4j27)
-- [Mastering Microservices with NestJS: A Practical Guide to Scalable Architectures](https://dev.to/mouloud_hasrane_c99b0f49a/building-scalable-microservices-with-nestjs-5d16)
-- [Understanding Replication and Sharding in System Design](https://dev.to/mouloud_hasrane_c99b0f49a/understanding-replication-and-sharding-in-system-design-50o)
-<!-- BLOG-POST-LIST:END -->  
 
-<br/>  
+* [How a Simple Screen Share Feature Turned Into a WebRTC Rabbit Hole](https://dev.to/mouloud_hasrane_c99b0f49a/how-a-simple-screen-share-feature-turned-into-a-webrtc-rabbit-hole-123j)
+* [A Deep Dive Into How Backend Servers Handle HTTP Connections](https://dev.to/mouloud_hasrane_c99b0f49a/a-deep-dive-on-how-backend-servers-handles-http-connections-1jom)
+* [WebSocket Authentication in NestJS: Handling JWT and Guards](https://dev.to/mouloud_hasrane_c99b0f49a/websocket-authentication-in-nestjs-handling-jwt-and-guards-4j27)
+* [Mastering Microservices with NestJS](https://dev.to/mouloud_hasrane_c99b0f49a/building-scalable-microservices-with-nestjs-5d16)
+* [Understanding Replication and Sharding in System Design](https://dev.to/mouloud_hasrane_c99b0f49a/understanding-replication-and-sharding-in-system-design-50o)
 
-  
+<!-- BLOG-POST-LIST:END -->
 
-<br/>  
+---
 
-  
+## Connect
 
-<br/>  
+<div align="center">
 
+<a href="https://linkedin.com/in/mouloud-hasrane-85bb47291">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
-<br />
+<a href="https://dev.to/mouloud_hasrane_c99b0f49a">
+  <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" />
+</a>
+
+<a href="https://medium.com/@mouloudhasrane24">
+  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+</a>
+
+<a href="https://instagram.com/flugelx">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+
+</div>
