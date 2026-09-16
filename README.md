@@ -43,13 +43,12 @@ Currently exploring **advanced NestJS patterns, Go, storage engines, and distrib
 
 ## Featured Work
 
-###  [Thor](https://github.com/mouloud240/Thor)
-
-A backend-focused project exploring scalable architecture, distributed systems concepts, and production-grade engineering practices.
+###  [PortD](https://github.com/mouloud240/PortD)
+Project hub for Algérie Télécom internships. An admin account (configured via environment) and intern accounts (created by admins) manage projects, ports, and runtime state from a single registry with stable URLs instead of raw host-and-port combinations.
 
 ### [AI Orchestration System](https://github.com/mouloud240/bob-the-builder)
 
-A multi-agent orchestration platform built with **TypeScript and Go**. It coordinates AI coding agents, isolates work using Git worktrees, and maintains auditable, recoverable execution state.
+A multi-agent orchestration platform built with **TypeScript**. It coordinates AI coding agents, isolates work using Git worktrees, and maintains auditable, recoverable execution state.
 
 ###  [MediaSoup Express](https://github.com/mouloud240/media-Soup-Express)
 
