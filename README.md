@@ -46,6 +46,11 @@ Currently exploring **advanced NestJS patterns, Go, storage engines, and distrib
 ###  [PortD](https://github.com/mouloud240/PortD)
 Project hub for Algérie Télécom internships. An admin account (configured via environment) and intern accounts (created by admins) manage projects, ports, and runtime state from a single registry with stable URLs instead of raw host-and-port combinations.
 
+
+###  [Raft](https://github.com/mouloud240/raft-implemenation)
+A simple educational golang based Raft implementation
+
+
 ### [AI Orchestration System](https://github.com/mouloud240/bob-the-builder)
 
 A multi-agent orchestration platform built with **TypeScript**. It coordinates AI coding agents, isolates work using Git worktrees, and maintains auditable, recoverable execution state.
