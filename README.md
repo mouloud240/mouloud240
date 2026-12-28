@@ -1,117 +1,70 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/leader-route-dark.svg">
+  <img src="assets/leader-route-light.svg" width="100%" alt="Mouloud Hasrane — three Raft nodes elect a leader and the Caddy route draws to it above the name">
+</picture>
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · mouloud240</sub></p>
-<h1>Mouloud Hasrane</h1>
-<h2>Backend Engineer</h2>
-<p>PATCHING TOGETHER</p>
-<p><strong>● Building and sharing work in public</strong></p>
-  
-<a href="https://github.com/mouloud240">
-  <img src="https://komarev.com/ghpvc/?username=mouloud240&label=Profile%20Views&color=red&style=flat" alt="Profile views" />
-</a>
+# Backend engineer, from routes to consensus.
 
-[![WakaTime](https://wakatime.com/badge/user/2265fdab-b958-49d1-8175-d67f90ff4a63.svg)](https://wakatime.com/@2265fdab-b958-49d1-8175-d67f90ff4a63)
-<p><sub>Based in Algeria</sub></p>
-<p><a href="https://github.com/mouloud240">GitHub</a> &nbsp;·&nbsp; <a href="https://mouloud.foo">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/145935984?u=5dc54fe1880e930d6acfa3822b3c6efaf2b03d98&amp;v=4" width="180" alt="Mouloud Hasrane GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+Mouloud Hasrane builds NestJS/TypeScript backends and Go distributed systems. Based in Algeria. **Open to backend roles.**
 
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend engineer · Node.js · NestJS · TypeScript · Go</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>44 repositories · 66 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,283 contributions · 141 active days</p></td>
-</tr>
-</table>
-
-
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>44</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>66</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,283</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>65</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mouloud240"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mouloud240&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145935984%3Fu%3D5dc54fe1880e930d6acfa3822b3c6efaf2b03d98%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=mouloud240&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145935984%3Fu%3D5dc54fe1880e930d6acfa3822b3c6efaf2b03d98%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mouloud Hasrane GitHub proof metrics" />
+<p>
+<a href="https://www.linkedin.com/in/mouloud-hasrane"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg">
+  <img src="assets/btn-linkedin-light.svg" height="36" align="top" alt="LinkedIn">
+</picture></a>
+<a href="https://mouloud.foo"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-website-dark.svg">
+  <img src="assets/btn-website-light.svg" height="36" align="top" alt="mouloud.foo — personal site">
 </picture></a>
 </p>
 
-<h2>Selected work</h2>
+## Selected work
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<a href="https://github.com/mouloud240/raft-implemenation"><img src="https://opengraph.githubassets.com/ab2c077384d3c8c8e6e06addccbcb6f6deb2948680b6daf1730d8ed582a490ff/mouloud240/raft-implemenation" width="100%" alt="Raft implementation cover" /></a>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/mouloud240/raft-implemenation">Raft</a></h3>
-<p>A simple educational Go-based Raft consensus implementation, built from the original paper by Diego Ongaro and John Ousterhout</p>
-<p><sub>Go · Distributed Systems · Open Source</sub></p>
-<p><a href="https://github.com/mouloud240/raft-implemenation">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/mouloud240/NestForge">NestForge</a></h3><p>An interactive CLI NestJS starter · 2,500+ npm downloads</p><p><sub>TypeScript · ⭐ 2</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/mouloud240/PortD">PortD</a></h3><p>A project tracker for interns project at Alg_telecom with auto routing using caddy and port allocation</p><p><sub>Go · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/mouloud240/bob-the-builder">AI Orchestration System</a></h3><p>A multi-agent orchestration platform coordinating AI coding agents with Go workers, isolated Git worktrees, and recoverable execution state</p><p><sub>TypeScript · Go</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mouloud240&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145935984%3Fu%3D5dc54fe1880e930d6acfa3822b3c6efaf2b03d98%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=mouloud240&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145935984%3Fu%3D5dc54fe1880e930d6acfa3822b3c6efaf2b03d98%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mouloud Hasrane technology stack" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/raft-dark.svg">
+  <img src="assets/raft-light.svg" width="100%" alt="Raft diagram: client through Caddy on port 8080 to the leader node, log replicated to the followers">
 </picture>
-</p>
 
-<table width="100%">
+### Raft — consensus, from the paper
+
+Solo project. A from-scratch Go implementation of Raft: leader election, log replication and persistence, with a small key-value state machine (set, increment, delete) over HTTP. Nodes talk gRPC; Caddy is pushed to the current leader whenever leadership changes, so clients always land on the node that can commit. Dynamic membership is not implemented yet — this is an educational build, kept close to Ongaro and Ousterhout's paper.
+
+[Code](https://github.com/mouloud240/raft-implemenation)
+
+```sh
+just up
+curl -i -X POST localhost:8080/set -d '{"key":"a","value":1,"operation":0}'
+```
+
+<table>
 <tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>48% of public code</sub></td>
-<td width="20%" align="center"><strong>Dart</strong><br /><sub>15% of public code</sub></td>
-<td width="20%" align="center"><strong>Go</strong><br /><sub>13% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-<h2>Consistency signal</h2>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mouloud240&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145935984%3Fu%3D5dc54fe1880e930d6acfa3822b3c6efaf2b03d98%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mouloud240&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145935984%3Fu%3D5dc54fe1880e930d6acfa3822b3c6efaf2b03d98%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mouloud Hasrane contribution activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nestforge-dark.svg">
+  <img src="assets/nestforge-light.svg" width="100%" alt="NestForge flow: create-nestforge scaffolds a NestJS base template with an optional GraphQL overlay">
 </picture>
-</p>
 
-<hr />
+<h3><a href="https://github.com/mouloud240/NestForge">NestForge</a></h3>
+<p>Solo project. An open-source CLI that scaffolds a production-ready NestJS backend: a REST base with auth, sessions, background jobs and Docker included, and an optional GraphQL layer on top. Answer a few prompts — or pass flags in CI — and build on a working app instead of a blank folder.</p>
+<p><a href="https://github.com/mouloud240/NestForge">Code</a> · <a href="https://www.npmjs.com/package/create-nestforge">npm</a> · <a href="https://nestforge.mouloud.foo">Site</a></p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/mouloud240">GitHub</a><br /><a href="https://mouloud.foo">Website</a></td>
+</td>
+<td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portd-dark.svg">
+  <img src="assets/portd-light.svg" width="100%" alt="PortD dashboard: project hub overview with active projects, used ports and project lifecycle">
+</picture>
+
+<h3><a href="https://github.com/mouloud240/PortD">PortD</a></h3>
+<p>Solo project. A Go project hub for intern projects: it registers projects, discovers which ports are actually listening, and gives each one a stable Caddy-routed URL — so nobody has to remember raw host-and-port combinations, or edit config per project. Server-rendered with templ, sqlc and SQLite.</p>
+<p><a href="https://github.com/mouloud240/PortD">Code</a></p>
+
+</td>
 </tr>
 </table>
 
+**Tools:** TypeScript · NestJS · Go · PostgreSQL · Prisma · Redis · GraphQL · gRPC · Docker · Caddy
+
+Open to backend roles — fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/mouloud-hasrane).
